@@ -6,3 +6,13 @@ body{
 h1{
     color: #333;
 }
+
+.btn {
+    padding: 10px;
+    background: red;
+    color: white;
+    animation: pulso 1s infinite alternate;
+}
+@keyframes pulso {
+    to { transform: scale(1.1); }
+}
